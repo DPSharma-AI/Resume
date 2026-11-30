@@ -1,120 +1,98 @@
+<!--
+  EDITING NOTES (delete this block before sending the resume)
+  - Everything in [square brackets] is a placeholder. Replace it with real facts, or delete the line.
+  - Every bullet follows this pattern: action verb + what you built or did + a measurable result.
+  - Keep it to 2 pages. The full publication list, awards and talks go in a separate academic CV.
+  - Only list projects you have actually built. Ideas to build are in MCP_Project_Ideas.md.
+-->
+
 # Dr. DP Sharma
 
-**Professor of Data Science | AI Developer | MCP Apps Builder**
+**AI Engineer and Professor of Data Science | LLM Applications and Model Context Protocol (MCP)**
 
-📍 [City, Country] · ✉️ [Email] · 📞 [Phone] · 🔗 [LinkedIn URL] · 💻 [GitHub URL] · 🌐 [Personal Website / Google Scholar]
-
----
-
-## Professional Summary
-
-Professor of Data Science and hands-on AI developer with [X]+ years of experience bridging academic research and practical software engineering. Experienced in machine learning, statistical modeling, and data-driven systems, and currently building applications on the **Model Context Protocol (MCP)** to connect large language models with real-world tools, data sources, and workflows. Known for translating complex AI concepts into working prototypes and for mentoring students and developers in modern AI engineering.
+[City, Country] | [Email] | [Phone] | linkedin.com/in/[handle] | github.com/[handle] | [Portfolio or Google Scholar URL]
 
 ---
 
-## Core Skills
+## Summary
 
-| Area | Skills |
-|---|---|
-| **AI & Machine Learning** | Machine Learning, Deep Learning, NLP, LLMs, Prompt Engineering, RAG, AI Agents |
-| **MCP & Agentic AI** | MCP Servers & Clients, Tool/Resource Design, Agent Workflows, LLM Tool Integration *(actively learning)* |
-| **Data Science** | Statistical Modeling, Predictive Analytics, Data Visualization, Experiment Design |
-| **Programming** | Python, [TypeScript / JavaScript], SQL, [R], [Other] |
-| **Libraries & Frameworks** | [pandas, NumPy, scikit-learn, PyTorch / TensorFlow, FastAPI, MCP SDK] |
-| **Tools & Platforms** | Git & GitHub, Jupyter, [Docker], [AWS / Azure / GCP], [Claude / OpenAI APIs] |
-| **Academic** | Curriculum Design, Research Supervision, Technical Writing, Public Speaking |
+AI engineer and Professor of Data Science with [X] years in machine learning and [X] years of building LLM-powered applications. Builds MCP servers that connect AI assistants such as Claude to real data and tools, drawing on deep experience in statistics, ML and teaching complex systems clearly. Has [one strongest proof point, e.g. "taught ML to 2,000+ students" or "published 30+ peer-reviewed papers"]. Seeking a [target role, e.g. AI Engineer / Developer Advocate / AI Education Lead] role where research rigor meets production AI.
 
 ---
 
-## Professional Experience
+## Technical Skills
 
-### Professor of Data Science
-**[University Name]** — [City, Country] · *[Start Year] – Present*
+**AI and LLMs:** LLM application development, Model Context Protocol (MCP), AI agents, tool calling, retrieval-augmented generation (RAG), prompt engineering, evaluation, NLP
 
-- Teach [undergraduate / postgraduate] courses in [Data Science, Machine Learning, AI, Big Data Analytics].
-- Designed and updated curriculum to include modern topics such as [LLMs, generative AI, AI agents].
-- Supervised [X] Master's and [X] PhD students on research in [research areas].
-- Led research projects funded by [Funding Body], totalling [amount, if relevant].
-- [Add an achievement with a measurable result, e.g. "Launched an AI lab used by X students per year"].
+**Machine Learning and Data Science:** Supervised and unsupervised learning, deep learning, statistical modeling, time series, experiment design, data visualization
 
-### [Previous Role, e.g. Associate Professor / Data Scientist]
-**[Institution / Company]** — [City, Country] · *[Start Year] – [End Year]*
+**Languages:** Python, SQL, [TypeScript / JavaScript], [R]
 
-- [Key responsibility or achievement]
-- [Key responsibility or achievement]
-- [Key responsibility or achievement]
+**Frameworks and Libraries:** MCP Python SDK, [MCP TypeScript SDK], [FastAPI], pandas, NumPy, scikit-learn, [PyTorch / TensorFlow], [LangChain / LlamaIndex]
+
+**Tools and Platforms:** Git and GitHub, Jupyter, [Docker], [AWS / Azure / GCP], [Anthropic Claude API / OpenAI API], [vector database, e.g. Chroma / pgvector]
 
 ---
 
-## AI & Developer Projects
+## Projects
 
-### [MCP App Project Name] · *In progress*
-*Python / TypeScript, MCP SDK, [LLM API]*
-- Building an MCP server that exposes [data source / tool] to AI assistants, enabling [what it lets users do].
-- Designing tools, resources, and prompts following the Model Context Protocol specification.
-- 🔗 [GitHub link]
+**[Project Name]** | Python, MCP Python SDK, [other tech] | github.com/[handle]/[repo]
+- Built an MCP server that exposes [data source or tool] to AI assistants through [N] tools, so users can [what it lets them do] in plain language.
+- [Design decision or technical challenge solved, e.g. "Added input validation and paginated results to keep responses within model context limits."]
+- [Result, e.g. "Used by [N] students in [course]" or "Cut [task] time from [X] to [Y]."]
 
-### [AI / Data Science Project Name]
-*[Tech stack]*
-- [What problem it solves and how]
-- [Result or impact, e.g. accuracy, users, adoption]
-- 🔗 [GitHub / demo link]
+**[Project Name]** | [Tech stack] | [Link]
+- [What you built and the problem it solves.]
+- [How it works, naming the key technique.]
+- [Measurable result: accuracy, users, time saved, stars, adoption.]
 
-### [Project Name]
-*[Tech stack]*
-- [Description and impact]
-- 🔗 [Link]
+**[Project Name]** | [Tech stack] | [Link]
+- [What you built and the problem it solves.]
+- [Measurable result.]
+
+---
+
+## Experience
+
+**Professor of Data Science** | [University Name], [City] | [Start Year] to Present
+- Teach [N] courses a year in [Machine Learning, Data Science, AI] to [N] [undergraduate / postgraduate] students.
+- Redesigned the [course name] curriculum to add LLMs, AI agents and MCP, with hands-on labs used by [N] students.
+- Supervised [N] PhD and [N] Master's students. [N] graduates now work in [industry roles / companies].
+- Led [N] research projects funded by [funding body] worth [amount].
+- [Applied industry or consulting work, e.g. "Built a predictive model for [partner] that improved [metric] by [X]%."]
+
+**[Previous Role]** | [Institution or Company], [City] | [Start Year] to [End Year]
+- [Action + what you did + measurable result.]
+- [Action + what you did + measurable result.]
 
 ---
 
 ## Education
 
-**Ph.D. in [Field]** — [University], [Year]
-*Thesis:* [Thesis title]
-
-**[Master's Degree] in [Field]** — [University], [Year]
-
-**[Bachelor's Degree] in [Field]** — [University], [Year]
+**Ph.D., [Field]** | [University] | [Year]
+**[Master's degree], [Field]** | [University] | [Year]
+**[Bachelor's degree], [Field]** | [University] | [Year]
 
 ---
 
-## Publications (Selected)
+## Selected Publications
 
-1. [Author(s)], "[Title]," *[Journal / Conference]*, [Year]. [DOI / link]
-2. [Author(s)], "[Title]," *[Journal / Conference]*, [Year]. [DOI / link]
-3. [Author(s)], "[Title]," *[Journal / Conference]*, [Year]. [DOI / link]
+[N]+ peer-reviewed publications, [N] citations (h-index [N]). Full list: [Google Scholar URL]
 
-*Full list available on [Google Scholar link].*
-
----
-
-## Certifications & Continuous Learning
-
-- **Building MCP Apps / AI Agents** — [Course or Platform], [Year] *(in progress)*
-- [Certification Name] — [Issuer], [Year]
-- [Certification Name] — [Issuer], [Year]
+- [Author(s)]. "[Most relevant AI / ML paper title]." *[Journal or Conference]*, [Year].
+- [Author(s)]. "[Paper title]." *[Journal or Conference]*, [Year].
+- [Author(s)]. "[Paper title]." *[Journal or Conference]*, [Year].
 
 ---
 
-## Awards & Recognition
+## Certifications
 
-- [Award Name] — [Awarding Body], [Year]
-- [Award Name] — [Awarding Body], [Year]
-
----
-
-## Talks, Workshops & Community
-
-- [Talk / Workshop Title] — [Event], [Year]
-- [Reviewer / Editorial Board Member] — [Journal / Conference]
-- [Open-source contributions, meetups, or communities]
+- [Certification name] | [Issuer] | [Year]
+- [Certification name] | [Issuer] | [Year]
 
 ---
 
-## Languages
+## Talks and Community
 
-[Language] (Native) · [Language] (Fluent) · [Language] ([Level])
-
----
-
-*References available on request.*
+- [Talk or workshop title] | [Event] | [Year]
+- [Open-source contribution, reviewer role, or community you lead]
